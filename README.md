@@ -14,6 +14,8 @@ pipeline_tag: text-generation
 
 # PicoMath Calculator (under 1M parameters)
 
+**Code:** https://github.com/Sharar12/PicoMathCalculator-1M · **Model checkpoints:** this Hugging Face repo (`checkpoint_stage1.pt` … `checkpoint_stage6.pt`) · **License:** MIT
+
 A transformer with **844,048 parameters** that understands a worded math request and writes a
 fixed calculator command. Deterministic math tools (SymPy, mpmath, SciPy, NetworkX, Matplotlib)
 then solve it exactly. The model never does arithmetic itself — it only translates language
