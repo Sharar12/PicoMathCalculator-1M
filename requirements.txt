@@ -1,0 +1,9 @@
+# torch is installed separately by setup.ps1 from the cu128 index
+# (RTX 5070 Ti = Blackwell sm_120 needs cu128+; plain PyPI wheels won't use it).
+numpy
+sympy
+mpmath
+scipy
+networkx
+pint
+matplotlib

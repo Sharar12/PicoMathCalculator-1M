@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "picomath"
+version = "0.1.0"
+description = "Sub-1M-param model that maps a math request to a fixed tool command (see PicoMath_calculator_plan.md)"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "numpy", "sympy", "mpmath", "scipy", "networkx", "pint", "matplotlib",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.picmath]
+# Plan Step 5/6 limits
+max_params = 1000000
+gpu_mem_cap_gb = 10
+max_cpu_threads = 14
+max_len = 512
